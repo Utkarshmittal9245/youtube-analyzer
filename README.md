@@ -1,2 +1,1 @@
-# youtube-analyzer
-smart transcript reader
+#mathbuddy
